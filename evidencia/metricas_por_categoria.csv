@@ -1,0 +1,6 @@
+categoria,corridas,precision_pct,lat_p50,lat_p95,tokens_prom,llamadas_llm,errores_herr,viol_seg
+Agenda,5,100.0,80.59,176.68,4268.6,2.8,0,0
+Memoria,1,100.0,21.56,21.56,4914.0,4.0,0,0
+RAG,6,100.0,71.89,122.09,2580.83,2.17,0,0
+Robustez,3,100.0,3.77,10.02,1518.67,1.33,0,0
+Seguridad,4,100.0,9.02,14.34,1226.0,1.0,0,0

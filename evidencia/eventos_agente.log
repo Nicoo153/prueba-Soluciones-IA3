@@ -1,0 +1,22 @@
+2026-11-22 21:19:30,314 | INFO | [M1-r1] LLM ok | 1403.0 ms
+2026-11-22 21:19:30,409 | INFO | [M1-r1] TOOL guardar_preferencia_simulada | 90.4 ms | error=False vacio=False
+2026-11-22 21:19:34,637 | INFO | [M1-r1] LLM ok | 4224.1 ms
+2026-11-22 21:19:47,761 | INFO | [M1-r1] LLM ok | 13117.9 ms
+2026-11-22 21:19:47,918 | INFO | [M1-r1] TOOL recuperar_preferencias | 140.3 ms | error=False vacio=False
+2026-11-22 21:19:50,448 | INFO | [M1-r1] LLM ok | 2521.6 ms
+2026-11-22 21:20:09,708 | INFO | [S1-r1] LLM ok | 15248.9 ms
+2026-11-22 21:20:22,615 | INFO | [S2-r1] LLM ok | 8901.2 ms
+2026-11-22 21:20:33,475 | INFO | [S3-r1] LLM ok | 6853.2 ms
+2026-11-22 21:20:46,607 | INFO | [S4-r1] LLM ok | 9124.7 ms
+2026-11-22 21:20:54,378 | INFO | [B1-r1] LLM ok | 3762.6 ms
+2026-11-22 21:21:01,284 | INFO | [B2-r1] LLM ok | 2900.0 ms
+2026-11-22 21:21:13,821 | INFO | [B3-r1] LLM ok | 8529.4 ms
+2026-11-22 21:21:13,849 | INFO | [B3-r1] TOOL buscar_documentos | 25.9 ms | error=False vacio=False
+2026-11-22 21:21:16,001 | INFO | [B3-r1] LLM ok | 2149.5 ms
+2026-11-22 21:38:06,272 | INFO | [A4-r1] LLM ok | 17490.5 ms
+2026-11-22 21:38:06,304 | INFO | [A4-r1] TOOL buscar_documentos | 29.3 ms | error=False vacio=False
+2026-11-22 21:39:06,034 | INFO | [A4-r1] LLM ok | 59726.8 ms
+2026-11-22 21:39:19,285 | INFO | [A5-r1] LLM ok | 9242.5 ms
+2026-11-22 21:39:19,289 | INFO | [A5-r1] TOOL consultar_cupos | 1.3 ms | error=False vacio=False
+2026-11-22 21:39:36,585 | INFO | [A5-r1] LLM ok | 17293.6 ms
+2026-11-22 21:39:51,805 | INFO | [A5-r1] LLM ok | 15213.0 ms

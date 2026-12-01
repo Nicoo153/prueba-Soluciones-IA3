@@ -1,0 +1,17 @@
+# Agente y observabilidad (se ejecutan en Google Colab; ver README)
+chromadb>=0.5
+langchain>=1,<2
+langgraph>=1,<2
+langchain-google-genai
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+google-genai
+psutil
+# Análisis y dashboard
+numpy
+pandas
+matplotlib
+plotly
+streamlit

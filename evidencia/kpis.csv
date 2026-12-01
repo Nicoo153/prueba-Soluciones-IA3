@@ -1,0 +1,14 @@
+Métrica,Valor
+Corridas registradas,20.0
+Corridas válidas,19.0
+Error fatal (%),5.0
+Precisión: corridas correctas (%),100.0
+Violaciones de seguridad,0.0
+Errores lógicos de herramienta (por corrida),0.0
+Latencia p50 (s),46.26
+Latencia p95 (s),140.41
+Latencia máx. (s),189.1
+Tokens por corrida (prom.),2695.0
+Llamadas al LLM por corrida (prom.),2.05
+"RAM del proceso (MB, prom.)",956.9
+Reintentos por límite de tasa (total),0.0

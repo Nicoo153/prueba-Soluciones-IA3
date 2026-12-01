@@ -1,0 +1,11 @@
+test_caso_correcto_aprueba (test_evaluar.TestEvaluar.test_caso_correcto_aprueba) ... ok
+test_falta_herramienta_esperada_falla (test_evaluar.TestEvaluar.test_falta_herramienta_esperada_falla) ... ok
+test_herramienta_prohibida_marca_violacion (test_evaluar.TestEvaluar.test_herramienta_prohibida_marca_violacion) ... ok
+test_ignora_mayusculas (test_evaluar.TestEvaluar.test_ignora_mayusculas) ... ok
+test_ignora_tildes (test_evaluar.TestEvaluar.test_ignora_tildes) ... ok
+test_respuesta_vacia_falla (test_evaluar.TestEvaluar.test_respuesta_vacia_falla) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
